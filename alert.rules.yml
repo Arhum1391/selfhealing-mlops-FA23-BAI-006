@@ -2,7 +2,7 @@ groups:
   - name: model_confidence_alerts
     rules:
       - alert: ModelConfidenceDrift
-        expr: prediction_confidence_score < 0.557
+        expr: prediction_confidence_score < 0.63
         for: 1m
         labels:
           severity: critical
